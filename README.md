@@ -79,6 +79,3 @@ The ensemble model achieved the highest performance among the tested models, pro
 
 ---
 
-⭐ If you found this project useful, please consider giving it a star on GitHub.
-
-This content can be directly copied into your `README.md` file and pushed to GitHub.
